@@ -1,11 +1,11 @@
 {
-    "version":  "1.2.8",
-    "build":  "20261130-0023",
-    "releasedAt":  1795969431,
+    "version":  "1.2.9",
+    "build":  "20261130-0042",
+    "releasedAt":  1795970557,
     "url":  "https://raw.githubusercontent.com/yunlin0930/pwpanel/main/pwpanel_linux_amd64",
-    "sha256":  "8612756655e03333be07dcd22483015ae7034af754f4e73b18f1aff603ed503f",
+    "sha256":  "f73dddae2cda15f9e6fa0f345f507791134b59fc6e37f42504dad49219e10a94",
     "notes":  [
-                  "自动构建 20261130-0023"
+                  "自动构建 20261130-0042"
               ],
     "minVersion":  "1.0.0"
 }
